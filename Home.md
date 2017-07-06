@@ -1,1 +1,3 @@
-Welcome to the NSpeex wiki!
+# Welcome to the NSpeex wiki!
+
+* [[manual]]
